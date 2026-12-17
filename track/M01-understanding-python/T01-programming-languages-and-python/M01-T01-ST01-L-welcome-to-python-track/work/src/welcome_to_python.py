@@ -1,2 +1,2 @@
 print ("hello world")
-print("i am from karnataka")
+print("day 2 of python")
