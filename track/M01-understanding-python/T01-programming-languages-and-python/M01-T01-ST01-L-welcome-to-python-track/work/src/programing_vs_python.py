@@ -1,4 +1,4 @@
-percentage=60
+percentage=56
 activebacklog=0
 
 if percentage>=60 and activebacklog==0:
